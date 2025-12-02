@@ -1,0 +1,12 @@
+{
+  "max_requests_per_day": 99,
+  "accounts": [
+    {
+      "name": "account_1",
+      "api_key": "YOUR_GOOGLE_API_KEY",
+      "cx": "YOUR_SEARCH_ENGINE_ID",
+      "requests_today": 0,
+      "last_reset": null
+    }
+  ]
+}
